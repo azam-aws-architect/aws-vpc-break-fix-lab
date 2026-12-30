@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# aws-vpc-break-fix-lab
-=======
 # Broken VPC Break-and-Fix Lab
 
 Hands-on AWS networking troubleshooting drill with a read-only diagnostic script and a 1-page RCA postmortem.
@@ -12,4 +9,3 @@ Hands-on AWS networking troubleshooting drill with a read-only diagnostic script
 ```bash
 chmod +x scripts/vpc_diag.sh
 AWS_REGION=us-east-1 ./scripts/vpc_diag.sh vpc-xxxxxxxx
->>>>>>> Add VPC break-and-fix lab
